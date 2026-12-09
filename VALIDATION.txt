@@ -1,0 +1,15 @@
+UzeWSP published-build validation, 2026-12-08
+=============================================
+
+- Fresh source checkout builds against all 307 unmodified kernel files from
+  upstream Uzebox commit 0d8af44811514105144bc61417394fdc4d13cdef.
+- NO_CHANNELS=1 is enabled; no kernel patch or stock synth channels are needed.
+- AVR build: 37,442 bytes flash, 2,126 bytes static SRAM.
+- The only deployed file is UZEWSP.UZE. packrom dependency support embeds the
+  generated melody VGM after its padded 60 KiB program and 512-byte header.
+- AVR emulator playback with 128 KiB SPI RAM loads bytes identical to that
+  embedded VGM, extracts its GD3 title, advances the timer and produces audio.
+- The shared title display preserves the 120-frame hold and eight-frame scroll
+  interval without overlapping the timer.
+- All common metadata/title headers match UzePSG's canonical copy.
+- A fresh checkout produces a UZE identical to the emulator-tested image.
