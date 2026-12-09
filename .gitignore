@@ -21,3 +21,7 @@ __pycache__/
 !/vgm/WSTEST.VGM
 !/vgm/WSPAGES.VGM
 !/vgm/WSMIX.VGM
+
+/default/.player-build-config*
+
+/default/*.pack.properties*
