@@ -185,7 +185,6 @@ static u8 vgm_probe_wonderswan(u32 start_pos);
 static void vgm_parse_until_wait(void);
 static void vgm_refill_audio_wait(void);
 
-static void InputDeviceHandler(void);
 static void UpdateCursor(u8 ylimit);
 static void PlayerInterface(void);
 static void DrawWindow(u8 x, u8 y, u8 w, u8 h,
